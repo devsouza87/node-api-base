@@ -203,31 +203,9 @@ git push -u origin main
 
 ---
 
-## 🚀 Próximos Passos
-
-Esta base pode ser expandida com:
-
-- 🔐 Autenticação com JWT ou OAuth
-- 🗄️ Integração com Prisma e PostgreSQL
-- 🐳 Docker e Docker Compose
-- 📚 Documentação com Swagger/OpenAPI
-- 🧪 Testes com Jest e Supertest
-- 📦 CI/CD com GitHub Actions
-- ☁️ Deploy na Render, Railway ou Vercel
-
----
-
 ## 👨‍💻 Autor
 
-Desenvolvido por **Cesar Augusto Amorim de Souza**.
-
-Este projeto faz parte da sua jornada para se tornar um **Desenvolvedor Full Stack JavaScript**.
-
----
-
-## 📜 Licença
-
-Este projeto está sob a licença MIT. Sinta-se livre para utilizá-lo e modificá-lo.
+Desenvolvido por **Cesar Augusto**.
 
 ---
 
